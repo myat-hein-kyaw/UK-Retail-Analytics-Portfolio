@@ -6,6 +6,8 @@ An end-to-end analytics project using synthetic UK retail data to investigate da
 
 **[View the Power BI dashboard (PDF)](03_PowerBI_Dashboard/Retail_Business_Dashboard.pdf)** · **[Download the Power BI project](03_PowerBI_Dashboard/Retail_Business_Dashboard.pbix)**
 
+**[View the Data Quality & Validation Log](DATA_QUALITY_LOG.md)**
+
 ## Business objectives
 
 - Assess sales performance by product category, channel and month.
