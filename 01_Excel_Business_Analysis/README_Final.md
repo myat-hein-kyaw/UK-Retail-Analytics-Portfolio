@@ -54,5 +54,12 @@ Synthetic retail data for September–November 2026, comprising 503 original sal
 ## Reporting limitations
 Financial totals exclude one transaction with an unresolved product reference. Total transaction and unit counts include that transaction (5 units). Three transactions have unknown customer identifiers. One transaction (S0245, Chocolate, quantity -2) has an unverified negative quantity. It is flagged for review and retained as signed activity in the financial totals (revenue -£6, cost -£3, gross profit -£3); it is not assumed to be a confirmed return. The analysis does not include operating expenses, so gross profit is not net profit. Findings demonstrate analytical techniques on synthetic data, not actual business outcomes.
 
-## Deliverable
-Open `Retail_Business_Analysis_Final.xlsx` in Microsoft Excel to review the sales calculations, KPI summary, category PivotTable and chart, and inventory analysis. The original synthetic dataset should be retained separately for reproducibility.
+## Deliverables
+
+- [Excel Business Analysis Workbook](Retail_Business_Analysis.xlsx)
+- [Original Synthetic Retail Dataset](UK_Retail_Raw_Dataset.xlsx)
+- [Data Quality & Validation Log](../DATA_QUALITY_LOG.md)
+
+Open the Excel Business Analysis Workbook in Microsoft Excel to review the sales calculations, KPI summary, category PivotTable and chart, and inventory analysis.
+
+The original synthetic dataset is retained separately for reproducibility.
