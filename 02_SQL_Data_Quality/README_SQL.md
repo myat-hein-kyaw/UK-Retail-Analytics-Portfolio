@@ -49,3 +49,12 @@ Relational database design, SQL DDL/DML, transactional import, data profiling, d
 
 ## Limitations
 This is a synthetic portfolio dataset, not a live commercial system. Reported financial results are conditional on available product prices and costs and include the unresolved negative quantity. Scripts are intended for sequential execution on a fresh schema. The raw channel audit returns binary values which MySQL Workbench may display as BLOB; this is a display behaviour, not a data error.
+
+## Supporting documentation
+
+- [Main Project Overview](../README.md)
+- [Data Quality & Validation Log](../DATA_QUALITY_LOG.md)
+- [Excel Business Analysis](../01_Excel_Business_Analysis/)
+- [Power BI Dashboard (PDF)](../03_PowerBI_Dashboard/Retail_Business_Dashboard.pdf)
+
+The SQL analysis forms part of the end-to-end retail analytics workflow, with eight business KPIs reconciled across Excel, MySQL and Power BI.
